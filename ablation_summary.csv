@@ -1,0 +1,13 @@
+System,Answer Quality Score (AQS),Faithfulness,HallucinationRate,Trust-Aware Answer Score (TAAS),RAG_Usage
+LLM-only,0.898,,,0.898,0.0
+RAG Hybrid (no filter),0.867,0.795,0.205,0.824,1.0
+Auto-RAG (relaxed prompt),0.843,0.345,0.655,0.644,0.7
+"Auto-RAG (Hybrid+Filter, strict)",0.857,0.327,0.673,0.642,0.7
+RAG Dense-only,0.802,0.33,0.67,0.519,1.0
+"Always-RAG (Hybrid+Filter, strict)",0.802,0.33,0.67,0.519,1.0
+RAG Hybrid (alpha=0.65),0.802,0.33,0.67,0.519,1.0
+RAG BM25-only,0.802,0.33,0.67,0.519,1.0
+RAG Hybrid (alpha=0.2),0.802,0.33,0.67,0.519,1.0
+RAG Hybrid (alpha=0.4),0.802,0.33,0.67,0.519,1.0
+RAG Hybrid (alpha=0.65),0.802,0.33,0.67,0.519,1.0
+RAG Hybrid (alpha=0.8),0.802,0.33,0.67,0.519,1.0
